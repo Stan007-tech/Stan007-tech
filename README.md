@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Stan 👋
 
-<!--
-**Stan007-tech/Stan007-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **Software Engineer** passionate about building clean, scalable applications and solving real-world problems with code.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Frameworks & Libraries:** React, Node.js
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+- Building full-stack web applications and strengthening my data structures & algorithms skills.
+- Open to software engineering internships, entry-level opportunities, and collaborative projects.
+
+### 📫 Connect With Me
+- **Email:** stanleyajukah.007@gmail.com
